@@ -9,11 +9,11 @@
 - [x] Celine
 
 ## Goals
-- [ ] Make sure everyone has access to the new repo
-- [ ] Take a look at the other team's [wiki](https://github.com/CMPUT301W21T02/Kotlout/wiki)
-- [ ] Go over the user stories, come up with some questions (tracked as issues) to ask Jill tomorrow
-- [ ] Assign roles (or everyone can do a little bit of everything)
-- [ ] Figure out meeting times using [when2meet](https://www.when2meet.com/?13197639-ogrBo)
+- [x] Make sure everyone has access to the new repo
+- [x] Take a look at the other team's [wiki](https://github.com/CMPUT301W21T02/Kotlout/wiki)
+- [x] Go over the user stories, come up with some questions (tracked as issues) to ask Jill tomorrow
+- [x] Assign roles (or everyone can do a little bit of everything)
+- [x] Figure out meeting times using [when2meet](https://www.when2meet.com/?13197639-ogrBo)
 
 ## [Work to be assigned](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530499)
 - Project Wiki and Product Backlog (someone to organize everything together nicely in Github) - Max
