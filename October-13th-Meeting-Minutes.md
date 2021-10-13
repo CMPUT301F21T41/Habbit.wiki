@@ -10,7 +10,7 @@
 
 ## Goals
 - [ ] Make sure everyone has access to the new repo
-- [ ] Take a look at the other team's wiki
+- [ ] Take a look at the other team's [wiki](https://github.com/CMPUT301W21T02/Kotlout/wiki)
 - [ ] Go over the user stories, come up with some questions (tracked as issues) to ask Jill tomorrow
 - [ ] Assign roles (or everyone can do a little bit of everything)
 
