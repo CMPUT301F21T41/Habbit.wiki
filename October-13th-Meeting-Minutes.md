@@ -21,7 +21,7 @@
 - UI Mockups and Storyboard Sequence
 - Object-Oriented Analysis - i.e. CRC cards, also maybe UML diagram? slightly unclear. Should probably ask Jill.
 
-## Things to remember
+## Additional Notes
 - Probably want to ask Jill for some feedback during the lab, so should have most of the deliverables completed by Thursday lab time
 - Also, changed rules on repo so a pull request requires an approval from any two members of the team before it can be merged to master
 - Added git branching tutorial on wiki for easy access
