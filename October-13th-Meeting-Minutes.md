@@ -13,6 +13,7 @@
 - [ ] Take a look at the other team's [wiki](https://github.com/CMPUT301W21T02/Kotlout/wiki)
 - [ ] Go over the user stories, come up with some questions (tracked as issues) to ask Jill tomorrow
 - [ ] Assign roles (or everyone can do a little bit of everything)
+- [ ] Figure out meeting times using when2meet
 
 ## [Work to be assigned](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530499)
 - Project Wiki and Product Backlog (someone to organize everything together nicely in Github)
@@ -22,4 +23,5 @@
 ## Things to remember
 - Probably want to ask Jill for some feedback during the lab, so should have most of the deliverables completed by Thursday lab time
 - Also, changed rules on repo so a pull request requires an approval from any two members of the team before it can be merged to master
+- Added git branching tutorial on wiki for easy access
 - [Figma](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=0%3A1)
