@@ -1,12 +1,12 @@
 # Yay! First meeting :)
 
 ## Attendance
-- [ ] Toufic
-- [ ] James
-- [ ] Sean
-- [ ] Jordan
-- [ ] Max
-- [ ] Celine
+- [x] Toufic
+- [x] James
+- [x] Sean
+- [x] Jordan
+- [x] Max
+- [x] Celine
 
 ## Goals
 - [ ] Make sure everyone has access to the new repo
