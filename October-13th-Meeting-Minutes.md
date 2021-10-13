@@ -1,0 +1,23 @@
+# Yay! First meeting :)
+
+## Attendance
+- [ ] Toufic
+- [ ] James
+- [ ] Sean
+- [ ] Jordan
+- [ ] Max
+- [ ] Celine
+
+## Goals
+- [ ] Make sure everyone has access to the new repo
+- [ ] Take a look at the other team's wiki
+- [ ] Go over the user stories, come up with some questions (tracked as issues) to ask Jill tomorrow
+- [ ] Assign roles (or everyone can do a little bit of everything)
+
+## [Work to be assigned](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530499)
+- Project Wiki and Product Backlog (someone to organize everything together nicely in Github)
+- UI Mockups and Storyboard Sequence
+- Object-Oriented Analysis - i.e. CRC cards, also maybe UML diagram? slightly unclear. Should probably ask Jill.
+
+## Things to remember
+- Probably want to ask Jill for some feedback during the lab, so should have most of the deliverables completed by Thursday lab time
