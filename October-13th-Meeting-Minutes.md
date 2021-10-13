@@ -21,3 +21,4 @@
 
 ## Things to remember
 - Probably want to ask Jill for some feedback during the lab, so should have most of the deliverables completed by Thursday lab time
+- Also, changed rules on repo so a pull request requires an approval from any two members of the team before it can be merged to master
