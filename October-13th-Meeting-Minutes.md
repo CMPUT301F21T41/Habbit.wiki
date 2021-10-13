@@ -16,10 +16,10 @@
 - [ ] Figure out meeting times using [when2meet](https://www.when2meet.com/?13197639-ogrBo)
 
 ## [Work to be assigned](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530499)
-- Project Wiki and Product Backlog (someone to organize everything together nicely in Github)
+- Project Wiki and Product Backlog (someone to organize everything together nicely in Github) - Max
     - Ideally have this done today so we can assign [story points](https://jexo.io/blog/guide-to-understanding-story-points/) (difficulty), as well as risk level (low, medium, high) to each user story as a group tomorrow
-- UI Mockups and Storyboard Sequence
-- Object-Oriented Analysis - i.e. CRC cards, also maybe UML diagram? slightly unclear. Should probably ask Jill.
+- UI Mockups and Storyboard Sequence - Celine, James, Jordan
+- Object-Oriented Analysis - i.e. CRC cards, also maybe UML diagram? slightly unclear. Should probably ask Jill - Toufic, Sean
 
 ## Additional Notes
 - Probably want to ask Jill for some feedback during the lab, so should have most of the deliverables completed by Thursday lab time
