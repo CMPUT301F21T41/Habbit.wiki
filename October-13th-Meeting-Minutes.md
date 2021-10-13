@@ -17,7 +17,7 @@
 
 ## [Work to be assigned](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530499)
 - Project Wiki and Product Backlog (someone to organize everything together nicely in Github)
-    - Ideally have this done today so we can assign story points (difficulty) to each user story as a group tomorrow
+    - Ideally have this done today so we can assign [story points](https://jexo.io/blog/guide-to-understanding-story-points/) (difficulty), as well as risk level (low, medium, high) to each user story as a group tomorrow
 - UI Mockups and Storyboard Sequence
 - Object-Oriented Analysis - i.e. CRC cards, also maybe UML diagram? slightly unclear. Should probably ask Jill.
 
