@@ -27,5 +27,8 @@
 - Added git branching tutorial on wiki for easy access
 - [Figma](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=0%3A1)
 
-## Questions
+## Questions for Jill
 - When setting the days of the week, does it repeat weekly, biweekly?
+
+## Questions for the team
+- Should we keep overlays, or use navigation to another screen instead
