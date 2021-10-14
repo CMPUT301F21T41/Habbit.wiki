@@ -26,3 +26,6 @@
 - Also, changed rules on repo so a pull request requires an approval from any two members of the team before it can be merged to master
 - Added git branching tutorial on wiki for easy access
 - [Figma](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=0%3A1)
+
+## Questions
+- When setting the days of the week, does it repeat weekly, biweekly?
