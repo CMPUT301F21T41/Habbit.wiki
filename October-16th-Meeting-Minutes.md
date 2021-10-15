@@ -11,7 +11,7 @@
 
 ## Goals
 
-## [Work to be assigned](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530499)
+## Work to be assigned
 
 ## Additional Notes
 
