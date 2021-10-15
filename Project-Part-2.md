@@ -9,6 +9,7 @@ OO Analysis - Toufic, Sean
 - screenshot of our project kanban in Github
 
 # UI Mockups + Story Sequence
+[Interactive Figma Board](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=0%3A1)
 - screenshots and link to our Figma board
 
 # OO Analysis
