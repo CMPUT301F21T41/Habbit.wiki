@@ -6,7 +6,7 @@ UI Mockup and Story Sequence - Celine, James
 OO Analysis - Toufic, Sean
 
 # Product Backlog
-- screenshot of our project kanban in Github
+[Our Project Board](https://github.com/CMPUT301F21T41/Habbit/projects/1)
 
 # UI Mockups + Story Sequence
 [Interactive Figma Board](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=0%3A1)
