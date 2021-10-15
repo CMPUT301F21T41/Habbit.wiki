@@ -19,6 +19,7 @@ Habit Events, Geolocation and Maps
 ![Habit Events](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/habit_events.png)
 
 Profile, Habit Following and Sharing
+
 ![Habbit following and sharing](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/following_sharing.png)
 
 ## Story sequence
