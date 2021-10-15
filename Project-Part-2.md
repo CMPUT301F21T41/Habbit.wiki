@@ -1,4 +1,7 @@
-Eventually, Project Part 2 will live here :)
+Project Part 2 Roles:
+UI Mockup and Story Sequence - Celine, James
+Product Backlog - Jordan, Max
+CRC cards - Toufic, Sean
 
 # Product Backlog
 - screenshot of our project kanban in Github
