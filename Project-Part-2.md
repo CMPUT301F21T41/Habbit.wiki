@@ -19,4 +19,5 @@ OO Analysis - Toufic, Sean
 ![bottom of storyboard](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/storyboard3.png)
 
 # OO Analysis
-- CRC cards and UML diagrams will live here
+## CRC Cards
+![](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/CRC_cards/CRC_Cards_habbit.drawio.png)
