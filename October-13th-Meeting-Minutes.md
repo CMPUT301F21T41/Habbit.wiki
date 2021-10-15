@@ -30,6 +30,7 @@
 ## Questions for Jill
 - When setting the days of the week, does it repeat weekly, biweekly?
 - What does "closely following plan over time" for US 01.09.01 mean?
+- How do we submit our project by the deadline? Is it a hard deadline (i.e. do our requirements need to be captured and frozen exactly at 4pm)
 
 ## Questions for the team
 - Should we keep overlays, or use navigation to another screen instead
