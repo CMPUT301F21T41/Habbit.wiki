@@ -22,6 +22,10 @@ Profile, Habit Following and Sharing
 
 ![Habbit following and sharing](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/following_sharing.png)
 
+Miscellaneous
+
+![Miscellaneous](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/misc.png)
+
 ## Story sequence
 ![top of storyboard](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/storyboard1.png)
 ![middle of storyboard](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/storyboard2.png)
