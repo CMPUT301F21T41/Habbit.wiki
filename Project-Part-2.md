@@ -13,7 +13,7 @@ OO Analysis - Toufic, Sean
 
 ## UI Mockups
 Login Screen
-![Login Screen](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=80%3A667)
+
 
 # OO Analysis
 - CRC cards and UML diagrams will live here
