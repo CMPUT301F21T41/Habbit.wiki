@@ -10,7 +10,10 @@ OO Analysis - Toufic, Sean
 
 # UI Mockups + Story Sequence
 [Interactive Figma Board](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=0%3A1)
-- screenshots and link to our Figma board
+
+## UI Mockups
+Login Screen
+![Login Screen](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=80%3A667)
 
 # OO Analysis
 - CRC cards and UML diagrams will live here
