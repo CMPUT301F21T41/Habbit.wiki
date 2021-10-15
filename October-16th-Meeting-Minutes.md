@@ -1,7 +1,6 @@
 # Meeting #2
 
 ## Attendance
-## Attendance
 - [ ] Toufic
 - [ ] James
 - [ ] Sean
