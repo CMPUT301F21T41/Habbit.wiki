@@ -12,7 +12,9 @@ OO Analysis - Toufic, Sean
 [Interactive Figma Board](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=0%3A1)
 
 ## UI Mockups
-Login Screen
+
+## Story sequence
+![top of storyboard](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/storyboard1.png)
 
 
 # OO Analysis
