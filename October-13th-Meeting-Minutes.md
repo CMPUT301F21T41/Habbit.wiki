@@ -19,7 +19,7 @@
 - Project Wiki and Product Backlog (someone to organize everything together nicely in Github) - Max
     - Ideally have this done today so we can assign [story points](https://jexo.io/blog/guide-to-understanding-story-points/) (difficulty), as well as risk level (low, medium, high) to each user story as a group tomorrow
 - UI Mockups and Storyboard Sequence - Celine, James, Jordan
-- Object-Oriented Analysis - i.e. CRC cards, also maybe UML diagram? slightly unclear. Should probably ask Jill - Toufic, Sean
+- Object-Oriented Analysis - i.e. CRC cards - Toufic, Sean
 
 ## Additional Notes
 - Probably want to ask Jill for some feedback during the lab, so should have most of the deliverables completed by Thursday lab time
@@ -29,9 +29,22 @@
 
 ## Questions for Jill
 - When setting the days of the week, does it repeat weekly, biweekly?
+    - No
 - What does "closely following plan over time" for US 01.09.01 mean?
+    - Keep trending arrow...
+    - Or show a count of how many times the plan was completed
 - How do we submit our project by the deadline? Is it a hard deadline (i.e. do our requirements need to be captured and frozen exactly at 4pm)
+    - Yes
 - How should we indicate our transitions for the UI mockup and how does it differ from a storyboard
+    - Tag with user story points, describe actions when buttons are clicked
+- US 01.02.01 Should the weekly plan be included in the adding habit overlay as optional or required?
+    - Required
+- US 03.01.01 What sort of information should be stored in the profile?
+    - Up to us, username, name, email etc...
+- Login is required!
 
 ## Questions for the team
-- Should we keep overlays, or use navigation to another screen instead
+- Should we keep overlays, or use navigation to another screen instead?
+    - keep overlays
+- Do we want to keep displaying the completed habits in the list or should we just remove them from the list?
+    - scoot the completed ones to the bottom of the list
