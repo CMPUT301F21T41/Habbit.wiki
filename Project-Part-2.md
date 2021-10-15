@@ -15,7 +15,8 @@ OO Analysis - Toufic, Sean
 
 ## Story sequence
 ![top of storyboard](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/storyboard1.png)
-
+![middle of storyboard](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/storyboard2.png)
+![bottom of storyboard](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/storyboard3.png)
 
 # OO Analysis
 - CRC cards and UML diagrams will live here
