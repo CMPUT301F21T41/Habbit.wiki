@@ -1,12 +1,12 @@
 # Meeting #3
 
 ## Attendance
-- [] Toufic
-- [] James
-- [] Sean
-- [] Jordan
-- [] Max
-- [] Celine
+- [ ] Toufic
+- [ ] James
+- [ ] Sean
+- [ ] Jordan
+- [ ] Max
+- [ ] Celine
 
 ## Goals
 
