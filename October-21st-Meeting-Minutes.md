@@ -13,7 +13,7 @@
     - What work needs to be re-assigned (if any)?
     - What tasks could use more definition or clarity?
     - Where are we hitting road blocks, if at all? 
-- [ ] Outline how we will treat weekly lab time
+- [x] Outline how we will treat weekly lab time
     - Weekly work period? Optional or required?
     - Stay the whole time? More? Less? etc.
 
