@@ -29,6 +29,7 @@
 - How to assign things so they can be completed concurrently?
     - Just a quirk of GitHub
     - Requires a lot of inter-team communication
+- Do we need to deal with the user disconnecting from the Internet?
 
 ## Questions for the team
 - Do we want to implement a DeleteHabitFragment, just to act as an 'are you sure you want to delete that?' kind of function?
