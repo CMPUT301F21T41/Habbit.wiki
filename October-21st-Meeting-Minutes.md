@@ -9,7 +9,7 @@
 - [x] Celine
 
 ## Goals
-- [ ] Evaluate current sprint trajectory
+- [x] Evaluate current sprint trajectory
     - What work needs to be re-assigned (if any)?
     - What tasks could use more definition or clarity?
     - Where are we hitting road blocks, if at all? 
@@ -24,6 +24,9 @@
 - Jill will mark our UI and tool use, another TA will mark our CRC/OO Analysis and Product Backlog
 - UI looks clean, colour and additional functionality can wait until everything works
 - Can the UI be exported instead for higher resolution?
+
+- Thursdays are for meeting in person, asking Jill questions and touching base with one another
+- Saturdays at 1 pm (on Discord) are for assigning next Sprint tasks and evaluating Sprint trajectory
 
 ## Questions for Jill
 - How to assign things so they can be completed concurrently?
