@@ -1,12 +1,12 @@
 # Meeting #3
 
 ## Attendance
-- [ ] Toufic
-- [ ] James
-- [ ] Sean
-- [ ] Jordan
-- [ ] Max
-- [ ] Celine
+- [x] Toufic
+- [x] James
+- [x] Sean
+- [x] Jordan
+- [x] Max
+- [x] Celine
 
 ## Goals
 - [ ] Evaluate current sprint trajectory
@@ -18,10 +18,17 @@
     - Stay the whole time? More? Less? etc.
 
 ## Work to be assigned
+- [Sprint 2]
 
 ## Additional Notes
+- Jill will mark our UI and tool use, another TA will mark our CRC/OO Analysis and Product Backlog
+- UI looks clean, colour and additional functionality can wait until everything works
+- Can the UI be exported instead for higher resolution?
 
 ## Questions for Jill
+- How to assign things so they can be completed concurrently?
+    - Just a quirk of GitHub
+    - Requires a lot of inter-team communication
 
 ## Questions for the team
 - Do we want to implement a DeleteHabitFragment, just to act as an 'are you sure you want to delete that?' kind of function?
