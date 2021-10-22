@@ -18,7 +18,7 @@
     - Stay the whole time? More? Less? etc.
 
 ## Work to be assigned
-- [Sprint 2]
+- [Sprint 2](https://github.com/CMPUT301F21T41/Habbit/labels/Sprint%202)
 
 ## Additional Notes
 - Jill will mark our UI and tool use, another TA will mark our CRC/OO Analysis and Product Backlog
