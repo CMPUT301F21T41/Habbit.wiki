@@ -23,3 +23,4 @@
 
 ## Questions for the team
 - Do we want to implement a DeleteHabitFragment, just to act as an 'are you sure you want to delete that?' kind of function?
+- Should we add testing to the workload?
