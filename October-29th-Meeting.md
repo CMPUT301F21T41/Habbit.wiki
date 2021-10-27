@@ -1,1 +1,1 @@
-- can users edit the titles of their habits
+- why do we have a profile object and a user object
