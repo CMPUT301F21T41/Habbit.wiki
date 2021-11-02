@@ -20,8 +20,8 @@
 - [ ] Update UI mockups and storyboard sequences
 
 ## Additional Notes
-- We should track bugs in the issues tab so we don't lose track of any of them
-- we shouldn't be pulling from other people's branches into our own, use master branch as checkpoint so we have isolated bugs
+- Track bugs in the issues tab so we don't lose track of any of them
+- Shouldn't be pulling from other people's branches into our own, use master branch as checkpoint so we have isolated bugs
 
 ## Questions for Jill
 
