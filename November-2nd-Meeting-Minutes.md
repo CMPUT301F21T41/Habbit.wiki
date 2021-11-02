@@ -9,6 +9,8 @@
 - [ ] Celine
 
 ## Goals
+- [ ] Review Project Part 3 Guidelines
+- [ ] Assign roles for Part 3
 - [ ] Discuss bugs in our code atm
 
 ## Work to be assigned
@@ -16,9 +18,9 @@
 - [ ] Runnable test cases (what is meant by test data??)
 - [ ] Document our design using UML class diagram
 - [ ] Update UI mockups and storyboard sequences
-- [ ] Discuss tracking bugs in the issues column so we don't forget about any of them
 
 ## Additional Notes
+- We should track bugs in the issues tab so we don't lose track of any of them
 
 ## Questions for Jill
 
