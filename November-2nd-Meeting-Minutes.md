@@ -1,23 +1,23 @@
 # Meeting #5
 
 ## Attendance
-- [ ] Toufic
-- [ ] James
+- [x] Toufic
+- [x] James
 - [ ] Sean
-- [ ] Jordan
-- [ ] Max
-- [ ] Celine
+- [x] Jordan
+- [x] Max
+- [x] Celine
 
 ## Goals
-- [ ] Review Project Part 3 Guidelines
-- [ ] Assign roles for Part 3
-- [ ] Discuss bugs in our code atm
+- [x] Review Project Part 3 Guidelines
+- [x] Assign roles for Part 3
+- [x] Discuss bugs in our code atm
 
 ## Work to be assigned
-- [ ] Code documentation (javadoc)
-- [ ] Runnable test cases (what is meant by test data??)
-- [ ] Document our design using UML class diagram
-- [ ] Update UI mockups and storyboard sequences
+- [x] Code documentation (javadoc)
+- [x] Runnable test cases (what is meant by test data??)
+- [x] Document our design using UML class diagram
+- [x] Update UI mockups and storyboard sequences
 
 ## Additional Notes
 - Track bugs in the issues tab so we don't lose track of any of them
