@@ -10,6 +10,8 @@
 
 ## Goals
 - [ ] Talk about the things that still need to get done before tomorrow (hopefully to be finished in the lab time)
+- [ ] Brainstorm tests
+
 
 ## Work to be assigned
 - [Sprint 2.5](https://github.com/CMPUT301F21T41/Habbit/projects/1?card_filter_query=label%3A%22sprint+2.5%22)
