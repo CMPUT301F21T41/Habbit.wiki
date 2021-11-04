@@ -11,6 +11,7 @@
 ## Goals
 - [ ] Talk about the things that still need to get done before tomorrow (hopefully to be finished in the lab time)
 - [ ] Brainstorm tests
+- [ ] Sprint Velocity in meeting minutes
 
 
 ## Work to be assigned
