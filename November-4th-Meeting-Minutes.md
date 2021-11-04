@@ -22,6 +22,7 @@
 
 
 ## Questions for Jill
+- Does our UML diagram only need to reflect what we currently have in our project or should we include things we plan to have too?
 
 ## Questions for the team
 - what work do we do here
