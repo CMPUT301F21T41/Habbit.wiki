@@ -30,7 +30,7 @@ Intent test cases for Habbit are found in androidTest, unit test cases for each 
 
 ## OO Design
 ![](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Habbit%20UML%20Class%20Diagram.png)
-[[https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Habbit%20UML%20Class%20Diagram.png|alt=UML Diagram Link]]
+[UML Diagram Link](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Habbit%20UML%20Class%20Diagram.pdf "UML Diagram")
 
 ## Product Backlog
 New and updated requirements are reflected in our project board. The user stories that are completed by the Project Part 3 checkpoint are marked under the [Project Part 3 milestone](https://github.com/CMPUT301F21T41/Habbit/projects/1?card_filter_query=milestone%3A%22project+part+3+--+half-way+checkpoint%22)
