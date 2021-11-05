@@ -19,9 +19,9 @@
 
 ## 01.05.01:
 ### delete habit
-		onClickListener for delete button
-		if the habit object has successfully been deleted
-		if the changes reflected on firestore
+* onClickListener for delete button
+* if the habit object has successfully been deleted
+* if the changes reflected on firestore
 			
 ## 01.06.01:
 ### title field
