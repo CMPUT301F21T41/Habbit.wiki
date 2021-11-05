@@ -37,5 +37,35 @@ New and updated requirements are reflected in our project board. The user storie
 
 ## UI Mockups and Story Sequences
 
+[Interactive Figma Board](https://www.figma.com/file/JCK0rA07EZlNiiKuX16RW0/Habbit?node-id=169%3A1488)
+
+###  UI Mockups
+
+Habits
+
+![Habits.jpg](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Project%203%20UI%20%2B%20StoryBoard/UI%20Mockups/Habits.JPG)
+
+Habit Events, Geolocation and Maps 
+
+![Habit Events, Geolocation, Maps.PNG](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Project%203%20UI%20%2B%20StoryBoard/UI%20Mockups/Habit%20Events%2C%20Geolocation%2C%20Maps.PNG)
+
+Profile, Habit Following and Sharing
+
+![Profile, Habit Following, Sharing.PNG](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Project%203%20UI%20%2B%20StoryBoard/UI%20Mockups/Profile%2C%20Habit%20Following%2C%20Sharing.PNG)
+
+Log Habit Event, CameraPhoto
+
+![Log Habit Event, CameraPhoto.PNG](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Project%203%20UI%20%2B%20StoryBoard/UI%20Mockups/Log%20Habit%20Event%2C%20CameraPhoto.PNG)
+
+Miscellaneous 
+
+![Misc.PNG](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Project%203%20UI%20%2B%20StoryBoard/UI%20Mockups/Misc.PNG)
+
+### Story Sequence
+
+![Storyboard sequence 01 ](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Project%203%20UI%20%2B%20StoryBoard/SB_vert01.PNG)
+![Storyboard sequence 02](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Project%203%20UI%20%2B%20StoryBoard/SB_vert02.PNG)
+![Storyboard sequence 03 ](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/Project%203%20UI%20%2B%20StoryBoard/SB_vert03.PNG)
+
 ## Sprint Planning and Reviews
 We kept a record of our meeting notes, found in the sidebar of this wiki. We also kept a record of what user stories were completed each sprint, under the labels: [Sprint 1](https://github.com/CMPUT301F21T41/Habbit/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Sprint+1%22), [Sprint 2](https://github.com/CMPUT301F21T41/Habbit/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Sprint+2%22), [Sprint 3](https://github.com/CMPUT301F21T41/Habbit/labels/Sprint%203)
