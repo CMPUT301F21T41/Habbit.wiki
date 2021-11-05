@@ -27,7 +27,7 @@
 - Mockup should reflect the changes made by Ken
 - Do NOT need to generate the javadocs right now only need to have them in the code
 
--robotium doesn't work anymore with firestore -> switch to espresso if it doesn't work (or we might be geniuses and already figured it out)
+- robotium doesn't work anymore with firestore -> switch to espresso if it doesn't work (or we might be geniuses and already figured it out)
 
 - update mockup
 
@@ -42,7 +42,6 @@
 
 -what can we do in terms of UI?
 - color?
-- 
 
 - if you do exactly what the project part says that is a 0
 
