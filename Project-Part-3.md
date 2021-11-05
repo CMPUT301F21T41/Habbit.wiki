@@ -31,9 +31,9 @@ Intent test cases for Habbit are found in androidTest, unit test cases for each 
 ## OO Design
 
 ## Product Backlog
-New and updated requirements reflected in our project board. The user stories that are completed by the Project Part 3 checkpoint are marked under the [Project Part 3 milestone](https://github.com/CMPUT301F21T41/Habbit/projects/1?card_filter_query=milestone%3A%22project+part+3+--+half-way+checkpoint%22)
+New and updated requirements are reflected in our project board. The user stories that are completed by the Project Part 3 checkpoint are marked under the [Project Part 3 milestone](https://github.com/CMPUT301F21T41/Habbit/projects/1?card_filter_query=milestone%3A%22project+part+3+--+half-way+checkpoint%22)
 
 ## UI Mockups and Story Sequences
 
 ## Sprint Planning and Reviews
-We kept a record of our meeting notes, found in the sidebar of this wiki
+We kept a record of our meeting notes, found in the sidebar of this wiki. We also kept a record of what user stories were completed each sprint, under the labels: [Sprint 1](https://github.com/CMPUT301F21T41/Habbit/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Sprint+1%22), [Sprint 2](https://github.com/CMPUT301F21T41/Habbit/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Sprint+2%22), [Sprint 3](https://github.com/CMPUT301F21T41/Habbit/labels/Sprint%203)
