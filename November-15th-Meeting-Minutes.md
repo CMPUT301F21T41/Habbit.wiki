@@ -2,8 +2,8 @@
 - [x] Toufic
 - [x] James
 - [x] Sean
-- [ ] Jordan
-- [ ] Max
+- [x] Jordan
+- [x] Max
 - [x] Celine
 
 ## Goals
