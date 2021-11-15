@@ -1,10 +1,10 @@
 ## Attendance
-- [ ] Toufic
-- [ ] James
-- [ ] Sean
+- [x] Toufic
+- [x] James
+- [x] Sean
 - [ ] Jordan
 - [ ] Max
-- [ ] Celine
+- [x] Celine
 
 ## Goals
 - [ ] Project Part 3 Review - what can we do better for project part 4
