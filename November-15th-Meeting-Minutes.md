@@ -22,6 +22,5 @@
     - [Tutorial on how to do that maybe](https://www.youtube.com/watch?v=x6-_va1R788)
 
 ## Questions for Jill
-- when a habit is deleted do we also delete the associated habit events?
 
 ## Questions for the team
