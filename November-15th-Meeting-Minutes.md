@@ -18,6 +18,8 @@
 ## Additional Notes
 - How to improve for next project part:
     - introduce acceptance tests to each user story (intent or unit??)
+- We should probably use bottom nav bar instead of several floating action buttons
+    - [Tutorial on how to do that maybe](https://www.youtube.com/watch?v=x6-_va1R788)
 
 ## Questions for Jill
 
