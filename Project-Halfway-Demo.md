@@ -19,6 +19,8 @@ MAX
 JAMES
 * step 10 - add a habit event (show character limit; 20 character limit), then add habit event
 * step 11 - show that the checkbox is checked after adding the habit event 
+
+TOUFIC
 * step 12 - go to habit events of the habit -- > edit the habit event (show it works )
 * step 13 - delete the habit event
 * * warning a bug (checkbox is left checked even after all habit events have been deleted) 
