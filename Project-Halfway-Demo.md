@@ -5,8 +5,11 @@ SEAN
 * step 2 - all habits - > show profile page
 * step 3 - edit profile, change email and name (show firebase) 
 
+CELINE
 * step 4 - back to all habits --> add habit (show character limits, date picker)
 * step 5 - edit the habit (show that it works) 
+
+TOUFIC
 * step 6 - delete the habit 
 * step 7 - make a new habit 
 * step 8 - view habit events of the habit (show that its empty) 
