@@ -1,8 +1,10 @@
 JORDAN
 * step 1  - register a user
 
+SEAN
 * step 2 - all habits - > show profile page
 * step 3 - edit profile, change email and name (show firebase) 
+
 * step 4 - back to all habits --> add habit (show character limits, date picker)
 * step 5 - edit the habit (show that it works) 
 * step 6 - delete the habit 
@@ -15,6 +17,7 @@ JORDAN
 * step 12 - go to habit events of the habit -- > edit the habit event (show it works )
 * step 13 - delete the habit event
 * * warning a bug (checkbox is left checked even after all habit events have been deleted) 
+
 JORDAN
 * step 14 - restart app to login as a diff user
 
