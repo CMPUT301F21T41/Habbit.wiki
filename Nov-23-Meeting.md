@@ -4,7 +4,7 @@
 - [ ] Sean
 - [ ] Jordan
 - [ ] Max
-- [x] Celine
+- [ ] Celine
 
 ## Goals
 - [ ] Check in and see progress on current user stories (how are tests going??)
