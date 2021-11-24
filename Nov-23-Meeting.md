@@ -7,17 +7,21 @@
 - [x] Celine
 
 ## Goals
-- [ ] Check in and see progress on current user stories (how are tests going??)
-- [ ] Make sure everyone's branches are up to date
-- [ ] Assign new user stories for the week
+- [x] Check in and see progress on current user stories (how are tests going??)
+- [x] Make sure everyone's branches are up to date
+- [x] Assign new user stories for the week
 - [ ] [Project Part 4 Requirements](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530503)
 
 ## Work to be assigned
 - [ ] CI - Github Actions
 
 ## Additional Notes
+- everyone is working on getting their current user stories done.
+- goal for the week -> have code frozen by Sunday at midnight
 
-    
+
 ## Questions for Jill
+- should we represent Saturday and Sunday different?
+- clarification about trending notifier
 
 ## Questions for the team
