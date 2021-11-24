@@ -10,10 +10,10 @@
 - [x] Check in and see progress on current user stories (how are tests going??)
 - [x] Make sure everyone's branches are up to date
 - [x] Assign new user stories for the week
-- [ ] [Project Part 4 Requirements](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530503)
+- [x] [Project Part 4 Requirements](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530503)
 
 ## Work to be assigned
-- [ ] CI - Github Actions
+- [x] CI - Github Actions
 
 ## Additional Notes
 - everyone is working on getting their current user stories done.
