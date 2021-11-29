@@ -32,7 +32,7 @@ Some known bugs/assumptions:
 Intent test cases for Habbit are found in androidTest, unit test cases for each model are found in test.
 
 ## OO Design
-![](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/_Final%20Habbit%20UML%20Class%20Diagram.pdf)
+![](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/_Final%20Habbit%20UML%20Class%20Diagram.png)
 [UML Diagram Link](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/_Final%20Habbit%20UML%20Class%20Diagram.pdf "UML Diagram")
 
 ## Product Backlog
