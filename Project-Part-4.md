@@ -5,6 +5,7 @@ In order for Habbit to work to its fullest potential, please enable location sha
 
 ## Addressing Feedback
 We received the following feedback from our TA:
+
 ### User Interface
 
 ### OO Analysis
@@ -20,6 +21,8 @@ Some known bugs/assumptions:
 ## Test Cases
 
 ## OO Design
+![](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/_Final%20Habbit%20UML%20Class%20Diagram.png)
+[UML Diagram Link](https://github.com/CMPUT301F21T41/Habbit/blob/master/doc/_Final%20Habbit%20UML%20Class%20Diagram.pdf "UML Diagram")
 
 ## Product Backlog
 
