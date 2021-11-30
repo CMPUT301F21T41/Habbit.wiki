@@ -1,4 +1,4 @@
-# [Project Part 4 Requirments]()
+# [Project Part 4 Requirements](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=5530503)
 
 ## Notes:
 In order for Habbit to work to its fullest potential, please enable location sharing and file permissions in Android settings :)
