@@ -26,7 +26,9 @@
 * 3c. Show character limitations for any appropriate input
 * 3d. Add another habit, but exclude today's day and set to private.
 * 3e. Add another habit, but set to public
+* 3f. Add another habit, show we can edit the habit, log a habit event, delete the habit itself, show that habit events are also deleted upon habit deletion.
 * 3f. Show drag and drop feature (reordering of habits) 
+* 3
 * // 3e. Show the habits are created in firestore.
 
 ## Logging Habit Event 
