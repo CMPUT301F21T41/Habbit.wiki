@@ -15,11 +15,13 @@
 
 # Steps
 
+### Jordan
 * 1. Open the app
 
 * 2a. Register an account  
-* // 2b. Show how the password is not stored in plain text, hashing added. 
+* // 2b. Show how the password is not stored in firestore in plain text
 
+### Toufic
 ## Creating a habit 
 * 3a. Ask audience possible habit names, otherwise use "Read", "Read a book", "Mow the lawn", etc
 * 3b. Add habit (showcase details of inputs to create a habit), make sure to also choose current day in the habit and set to public.
@@ -30,6 +32,7 @@
 * 3f. Show drag and drop feature (reordering of habits) 
 * // 3e. Show the habits are created in firestore.
 
+### Sean & Max
 ## Logging Habit Event 
 * 4a. Switch to today's habits view, show that the habit with today's date is there but not the other habits. 
 * 4b. Show that the checkbox, and progress circle interchange depending on the view (Todays' vs All)
@@ -41,6 +44,7 @@
 * 4h. Delete the habit event
 * 4i. Logout account, restart app instance
 
+### Celine
 ## Social
 * 5. Register a new account 
 * 5a. Go to Feed, follow the first registered user 
