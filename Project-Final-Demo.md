@@ -21,14 +21,14 @@
 * 2a. Register an account  
 * // 2b. Show how the password is not stored in firestore in plain text
 
-### Toufic
+### Toufic James
 ## Creating a habit 
 * 3a. Ask audience possible habit names, otherwise use "Read", "Read a book", "Mow the lawn", etc
 * 3b. Add habit (showcase details of inputs to create a habit), make sure to also choose current day in the habit and set to public.
 * 3c. Show character limitations for any appropriate input
 * 3d. Add another habit, but exclude today's day and set to private.
 * 3e. Add another habit, but set to public
-* 3f. Add another habit, show we can edit the habit, log a habit event, delete the habit itself, show that habit events are also deleted upon habit deletion.
+* 3f. Add another habit, show we can edit the habit
 * 3f. Show drag and drop feature (reordering of habits) 
 * // 3e. Show the habits are created in firestore.
 
